@@ -5,7 +5,7 @@ description = "description"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "aiosmtplib>=4.0.1",
+    "aiosmtplib>=5.1.0",
     "alembic>=1.15.2",
     "asyncpg>=0.30.0",
     "fastapi[all]>=0.115.12",
